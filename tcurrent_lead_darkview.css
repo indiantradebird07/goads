@@ -1,0 +1,207 @@
+/*
+ * Dark-view readability fixes for tcurrent_lead.aspx.
+ *
+ * Include this stylesheet after the page's existing theme/page styles, or paste
+ * these rules at the end of the page-level <style> block.
+ */
+
+body.dashboard-w3crm.darkview,
+body.dashboard-w3crm.dark-view,
+body.dashboard-w3crm.dark,
+body.dashboard-w3crm.dark-theme,
+body.dashboard-w3crm[data-theme="dark"],
+body.dashboard-w3crm[data-theme-version="dark"] {
+    background: #0f172a !important;
+    color: #e5e7eb !important;
+}
+
+body.dashboard-w3crm.darkview .page-content,
+body.dashboard-w3crm.dark-view .page-content,
+body.dashboard-w3crm.dark .page-content,
+body.dashboard-w3crm.dark-theme .page-content,
+body.dashboard-w3crm[data-theme="dark"] .page-content,
+body.dashboard-w3crm[data-theme-version="dark"] .page-content {
+    background: #0f172a !important;
+    color: #e5e7eb !important;
+}
+
+body.dashboard-w3crm.darkview .tc-page-card,
+body.dashboard-w3crm.dark-view .tc-page-card,
+body.dashboard-w3crm.dark .tc-page-card,
+body.dashboard-w3crm.dark-theme .tc-page-card,
+body.dashboard-w3crm[data-theme="dark"] .tc-page-card,
+body.dashboard-w3crm[data-theme-version="dark"] .tc-page-card,
+body.dashboard-w3crm.darkview .portlet-body,
+body.dashboard-w3crm.dark-view .portlet-body,
+body.dashboard-w3crm.dark .portlet-body,
+body.dashboard-w3crm.dark-theme .portlet-body,
+body.dashboard-w3crm[data-theme="dark"] .portlet-body,
+body.dashboard-w3crm[data-theme-version="dark"] .portlet-body,
+body.dashboard-w3crm.darkview .tc-table-wrap,
+body.dashboard-w3crm.dark-view .tc-table-wrap,
+body.dashboard-w3crm.dark .tc-table-wrap,
+body.dashboard-w3crm.dark-theme .tc-table-wrap,
+body.dashboard-w3crm[data-theme="dark"] .tc-table-wrap,
+body.dashboard-w3crm[data-theme-version="dark"] .tc-table-wrap {
+    background: #111827 !important;
+    border-color: #334155 !important;
+    color: #e5e7eb !important;
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.35) !important;
+}
+
+body.dashboard-w3crm.darkview .tc-title,
+body.dashboard-w3crm.dark-view .tc-title,
+body.dashboard-w3crm.dark .tc-title,
+body.dashboard-w3crm.dark-theme .tc-title,
+body.dashboard-w3crm[data-theme="dark"] .tc-title,
+body.dashboard-w3crm[data-theme-version="dark"] .tc-title,
+body.dashboard-w3crm.darkview .control-label,
+body.dashboard-w3crm.dark-view .control-label,
+body.dashboard-w3crm.dark .control-label,
+body.dashboard-w3crm.dark-theme .control-label,
+body.dashboard-w3crm[data-theme="dark"] .control-label,
+body.dashboard-w3crm[data-theme-version="dark"] .control-label {
+    color: #f8fafc !important;
+}
+
+body.dashboard-w3crm.darkview .tc-lead-count,
+body.dashboard-w3crm.dark-view .tc-lead-count,
+body.dashboard-w3crm.dark .tc-lead-count,
+body.dashboard-w3crm.dark-theme .tc-lead-count,
+body.dashboard-w3crm[data-theme="dark"] .tc-lead-count,
+body.dashboard-w3crm[data-theme-version="dark"] .tc-lead-count {
+    background: #172554 !important;
+    color: #bfdbfe !important;
+}
+
+body.dashboard-w3crm.darkview .form-control,
+body.dashboard-w3crm.dark-view .form-control,
+body.dashboard-w3crm.dark .form-control,
+body.dashboard-w3crm.dark-theme .form-control,
+body.dashboard-w3crm[data-theme="dark"] .form-control,
+body.dashboard-w3crm[data-theme-version="dark"] .form-control {
+    background: #1f2937 !important;
+    border-color: #475569 !important;
+    color: #f8fafc !important;
+}
+
+body.dashboard-w3crm.darkview .form-control option,
+body.dashboard-w3crm.dark-view .form-control option,
+body.dashboard-w3crm.dark .form-control option,
+body.dashboard-w3crm.dark-theme .form-control option,
+body.dashboard-w3crm[data-theme="dark"] .form-control option,
+body.dashboard-w3crm[data-theme-version="dark"] .form-control option {
+    background: #1f2937 !important;
+    color: #f8fafc !important;
+}
+
+body.dashboard-w3crm.darkview .form-control::placeholder,
+body.dashboard-w3crm.dark-view .form-control::placeholder,
+body.dashboard-w3crm.dark .form-control::placeholder,
+body.dashboard-w3crm.dark-theme .form-control::placeholder,
+body.dashboard-w3crm[data-theme="dark"] .form-control::placeholder,
+body.dashboard-w3crm[data-theme-version="dark"] .form-control::placeholder {
+    color: #cbd5e1 !important;
+}
+
+body.dashboard-w3crm.darkview .tcustom-table,
+body.dashboard-w3crm.dark-view .tcustom-table,
+body.dashboard-w3crm.dark .tcustom-table,
+body.dashboard-w3crm.dark-theme .tcustom-table,
+body.dashboard-w3crm[data-theme="dark"] .tcustom-table,
+body.dashboard-w3crm[data-theme-version="dark"] .tcustom-table {
+    color: #e5e7eb !important;
+}
+
+body.dashboard-w3crm.darkview .tcustom-table tbody td,
+body.dashboard-w3crm.dark-view .tcustom-table tbody td,
+body.dashboard-w3crm.dark .tcustom-table tbody td,
+body.dashboard-w3crm.dark-theme .tcustom-table tbody td,
+body.dashboard-w3crm[data-theme="dark"] .tcustom-table tbody td,
+body.dashboard-w3crm[data-theme-version="dark"] .tcustom-table tbody td {
+    background: #111827 !important;
+    border-color: #334155 !important;
+    color: #e5e7eb !important;
+}
+
+body.dashboard-w3crm.darkview .tcustom-table tbody tr:nth-child(even) td,
+body.dashboard-w3crm.dark-view .tcustom-table tbody tr:nth-child(even) td,
+body.dashboard-w3crm.dark .tcustom-table tbody tr:nth-child(even) td,
+body.dashboard-w3crm.dark-theme .tcustom-table tbody tr:nth-child(even) td,
+body.dashboard-w3crm[data-theme="dark"] .tcustom-table tbody tr:nth-child(even) td,
+body.dashboard-w3crm[data-theme-version="dark"] .tcustom-table tbody tr:nth-child(even) td {
+    background: #182235 !important;
+}
+
+body.dashboard-w3crm.darkview .tcustom-table tbody tr:hover td,
+body.dashboard-w3crm.dark-view .tcustom-table tbody tr:hover td,
+body.dashboard-w3crm.dark .tcustom-table tbody tr:hover td,
+body.dashboard-w3crm.dark-theme .tcustom-table tbody tr:hover td,
+body.dashboard-w3crm[data-theme="dark"] .tcustom-table tbody tr:hover td,
+body.dashboard-w3crm[data-theme-version="dark"] .tcustom-table tbody tr:hover td {
+    background: #1e3a5f !important;
+    color: #ffffff !important;
+}
+
+body.dashboard-w3crm.darkview .tcustom-table tbody td strong,
+body.dashboard-w3crm.dark-view .tcustom-table tbody td strong,
+body.dashboard-w3crm.dark .tcustom-table tbody td strong,
+body.dashboard-w3crm.dark-theme .tcustom-table tbody td strong,
+body.dashboard-w3crm[data-theme="dark"] .tcustom-table tbody td strong,
+body.dashboard-w3crm[data-theme-version="dark"] .tcustom-table tbody td strong,
+body.dashboard-w3crm.darkview .tcustom-table tbody td label,
+body.dashboard-w3crm.dark-view .tcustom-table tbody td label,
+body.dashboard-w3crm.dark .tcustom-table tbody td label,
+body.dashboard-w3crm.dark-theme .tcustom-table tbody td label,
+body.dashboard-w3crm[data-theme="dark"] .tcustom-table tbody td label,
+body.dashboard-w3crm[data-theme-version="dark"] .tcustom-table tbody td label,
+body.dashboard-w3crm.darkview .tcustom-table tbody td span,
+body.dashboard-w3crm.dark-view .tcustom-table tbody td span,
+body.dashboard-w3crm.dark .tcustom-table tbody td span,
+body.dashboard-w3crm.dark-theme .tcustom-table tbody td span,
+body.dashboard-w3crm[data-theme="dark"] .tcustom-table tbody td span,
+body.dashboard-w3crm[data-theme-version="dark"] .tcustom-table tbody td span {
+    color: inherit !important;
+}
+
+body.dashboard-w3crm.darkview .tcustom-table [id*='lbl_status'],
+body.dashboard-w3crm.dark-view .tcustom-table [id*='lbl_status'],
+body.dashboard-w3crm.dark .tcustom-table [id*='lbl_status'],
+body.dashboard-w3crm.dark-theme .tcustom-table [id*='lbl_status'],
+body.dashboard-w3crm[data-theme="dark"] .tcustom-table [id*='lbl_status'],
+body.dashboard-w3crm[data-theme-version="dark"] .tcustom-table [id*='lbl_status'] {
+    background: #075985 !important;
+    color: #e0f2fe !important;
+}
+
+body.dashboard-w3crm.darkview .tcustom-table a[id='lnk_history'],
+body.dashboard-w3crm.dark-view .tcustom-table a[id='lnk_history'],
+body.dashboard-w3crm.dark .tcustom-table a[id='lnk_history'],
+body.dashboard-w3crm.dark-theme .tcustom-table a[id='lnk_history'],
+body.dashboard-w3crm[data-theme="dark"] .tcustom-table a[id='lnk_history'],
+body.dashboard-w3crm[data-theme-version="dark"] .tcustom-table a[id='lnk_history'] {
+    background: #1e3a8a !important;
+    border-color: #3b82f6 !important;
+    color: #dbeafe !important;
+}
+
+body.dashboard-w3crm.darkview .custom-pager,
+body.dashboard-w3crm.dark-view .custom-pager,
+body.dashboard-w3crm.dark .custom-pager,
+body.dashboard-w3crm.dark-theme .custom-pager,
+body.dashboard-w3crm[data-theme="dark"] .custom-pager,
+body.dashboard-w3crm[data-theme-version="dark"] .custom-pager {
+    background: #111827 !important;
+    border-color: #334155 !important;
+}
+
+body.dashboard-w3crm.darkview .custom-pager a,
+body.dashboard-w3crm.dark-view .custom-pager a,
+body.dashboard-w3crm.dark .custom-pager a,
+body.dashboard-w3crm.dark-theme .custom-pager a,
+body.dashboard-w3crm[data-theme="dark"] .custom-pager a,
+body.dashboard-w3crm[data-theme-version="dark"] .custom-pager a {
+    background: #1f2937 !important;
+    border-color: #475569 !important;
+    color: #e5e7eb !important;
+}
